@@ -1,0 +1,9 @@
+{
+  "name": "bfhl-challenge",
+  "version": "1.0.0",
+  "description": "Chitkara Full Stack Engineering Challenge",
+  "scripts": {
+    "server": "cd server && npm start",
+    "client": "cd frontend && python -m http.server 8000 2>/dev/null || python3 -m http.server 8000"
+  }
+}
